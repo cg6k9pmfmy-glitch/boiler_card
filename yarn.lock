@@ -1342,7 +1342,7 @@ __metadata:
     eslint-config-prettier: "npm:^10.1.8"
     eslint-plugin-import: "npm:^2.32.0"
     eslint-plugin-prettier: "npm:^5.5.5"
-    home-assistant-js-websocket: "npm:9.6.0"
+    home-assistant-js-websocket: "npm:9.11.0"
     lit: "npm:^3.3.2"
     prettier: "npm:^3.8.1"
     rollup: "npm:^4.20.0"
@@ -2423,7 +2423,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"home-assistant-js-websocket@npm:9.6.0, home-assistant-js-websocket@npm:^9.6.0":
+"home-assistant-js-websocket@npm:9.11.0":
+  version: 9.11.0
+  resolution: "home-assistant-js-websocket@npm:9.11.0"
+  checksum: 10c0/f7a9d2114aa16ea518f31193205668adc7938ed1ed48b65a860191b0d86ac2d3f6c1c9603403f6a050257f4a18182fe7fef8d6bfcfecf26704dea0501ca763a9
+  languageName: node
+  linkType: hard
+
+"home-assistant-js-websocket@npm:^9.6.0":
   version: 9.6.0
   resolution: "home-assistant-js-websocket@npm:9.6.0"
   checksum: 10c0/92973a99c21efbd15e093f12ebc7797d1d86a305246e2a6cbe5cd7d980fa916c216ffb3459a9aa17c23adf7339773a176c99783386b6fb5688972bad3107ab7b
